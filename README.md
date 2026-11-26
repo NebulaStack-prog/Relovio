@@ -2,9 +2,14 @@
 
 <img src="https://github.com/NebulaStack-prog/Relovio/raw/main/Relovio.png" width="200" height="230">
 
-* **ID:** NS-020
-
-* **Status:** Product
+| Project Information | Details |
+|---|---|
+| Project ID | NS-020 |
+| Direction | Infotech |
+| Development Phase | Phase II |
+| Version | Not tagged |
+| Platform | Web / React / FastAPI |
+| Status | Product |
 
 > **Moving without chaos.** A full-stack web application designed to digitize and organize your moving process. Track boxes, manage tasks, generate QR codes for physical labels, and never lose your essentials again.
 
